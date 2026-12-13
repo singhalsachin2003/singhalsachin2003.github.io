@@ -1,6 +1,6 @@
 # Privacy Policy — Cornerstone
 
-**Last updated: 25 November 2026**
+**Last updated: 10 December 2026**
 
 Cornerstone is a study app for CFA® and FRM® candidates, published by GroundLearn.
 
@@ -106,9 +106,10 @@ rather than waiting for a store release.
 ## Advertising
 
 Until you buy the one-time unlock, Cornerstone shows advertising: a small banner on the
-Home, Topics, Review and Profile screens, and an occasional full-screen advert after you
-finish a practice or mock sitting. It never appears in the middle of a question or a
-sitting. The adverts are served by Google AdMob. **Buying the unlock removes them**, and
+Home, Topics, Review and Profile screens, the glossary, the formula sheet, the segment list
+and the results of a sitting, and an occasional full-screen advert after you finish a set
+of snapshot cards or a practice or mock sitting. It never appears in the middle of a
+question or a sitting. The adverts are served by Google AdMob. **Buying the unlock removes them**, and
 anyone who was using Cornerstone before advertising was introduced does not see any.
 
 To show an advert, Google's advertising library collects and uses information from your

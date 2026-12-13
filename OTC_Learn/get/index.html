@@ -17,8 +17,8 @@
 </head>
 <body>
   <main>
-    <p>Taking you to OTC Learn on Google Play&hellip;</p>
-    <p><a id="play" href="https://play.google.com/store/apps/details?id=com.otclearn.app">Open Google Play</a></p>
+    <p>Taking you to OTC Learn in your phone&rsquo;s app store&hellip;</p>
+    <p><a id="ios" href="https://apps.apple.com/app/id6839031693">App Store</a> &middot; <a id="play" href="https://play.google.com/store/apps/details?id=com.otclearn.app">Google Play</a></p>
   </main>
   <script>
     (function () {
@@ -28,7 +28,10 @@
       var url = ok.indexOf(c) > -1 ? base + "&listing=" + c : base;
       var a = document.getElementById("play");
       if (a) a.href = url;
-      location.replace(url);
+      // iPadOS Safari sends a Mac user agent, so a Mac with a touch screen is an iPad.
+      var ua = navigator.userAgent || "";
+      var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      location.replace(ios ? "https://apps.apple.com/app/id6839031693" : url);
     })();
   </script>
 </body>
