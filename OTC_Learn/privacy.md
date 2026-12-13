@@ -5,7 +5,7 @@ permalink: /OTC_Learn/privacy/
 
 # Privacy Policy for OTC Learn
 
-**Last updated: 25 November 2026**
+**Last updated: 10 December 2026**
 
 OTC Learn is an educational app about over-the-counter derivatives. This policy
 describes what the app does and does not do with your information.
@@ -128,8 +128,9 @@ audience.
 ## Advertising
 
 Until you buy the one-time unlock, the app shows advertising: a small banner on
-the browsing screens, and an occasional full-screen advert after you finish a
-quiz. It never appears in the middle of a lesson or a question. The adverts are
+the browsing screens and the quiz results, and an occasional full-screen advert
+after you finish a quiz or a lesson. It never appears in the middle of a lesson
+or a question. The adverts are
 served by Google AdMob. **Buying the unlock removes them**, and anyone who was
 using the app before advertising was introduced does not see any.
 
