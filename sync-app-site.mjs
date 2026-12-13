@@ -23,6 +23,13 @@
  *   - `_layouts/default.html`       -> `_layouts/<app>.html`
  *   - jekyll-sitemap's per-site sitemap -> a `<App>/sitemap.xml` Liquid template
  *
+ * Pages that moved to groundlearn.com (see MOVED below) are not copied as pages.
+ * Each one becomes a small stub at its old URL that sends the visitor, and search
+ * engines, to the new address, keeping any #anchor. The stub is left out of the
+ * app's sitemap. App Links are unaffected: with the app installed, Android and iOS
+ * still open these URLs in the app before any page loads. Preview syncs
+ * (--prefix) copy the pages as they are.
+ *
  * Files listed under `exclude:` in the app's own _config.yml (working notes such
  * as PRICING.md) are never copied. The target folder is replaced wholesale, so a
  * page deleted in the app repo disappears here too.
@@ -56,6 +63,48 @@ const excludes = new Set();
   }
 }
 const SKIP_TOP = new Set(['_config.yml', '_layouts', '.well-known']);
+
+// Study pages that now live on groundlearn.com. Keyed by the page's permalink in
+// the app's docs/ (before the /<App> folder is added). Everything under a prefix
+// redirects to the same path under the new base.
+const MOVED = {
+  CornerStone: [
+    ['/cfa/', 'https://groundlearn.com/cfa/'],
+    ['/frm/', 'https://groundlearn.com/frm/'],
+  ],
+  OTC_Learn: [
+    ['/product/', 'https://groundlearn.com/otc/product/'],
+    ['/category/', 'https://groundlearn.com/otc/category/'],
+    ['/glossary/', 'https://groundlearn.com/otc/glossary/'],
+  ],
+};
+const movedTo = (text) => {
+  if (prefix) return null;
+  const fm = text.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n/);
+  const m = fm && fm[1].match(/^permalink:\s*(\S+)\s*$/m);
+  if (!m) return null;
+  const link = '/' + m[1].replace(/^\//, '');
+  for (const [from, to] of MOVED[app] || []) {
+    if (link.startsWith(from)) return { link, to: to + link.slice(from.length) };
+  }
+  return null;
+};
+const esc = (u) => u.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+const redirectStub = (permalink, to) => `---
+layout: null
+permalink: ${permalink}
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<title>This page has moved to groundlearn.com</title>
+<link rel="canonical" href="${esc(to)}">
+<meta http-equiv="refresh" content="0; url=${esc(to)}">
+<script>location.replace(${JSON.stringify(to)} + location.hash)</script>
+<p>This page has moved to <a href="${esc(to)}">${esc(to)}</a>.</p>
+</html>
+`;
 
 const APP_URL = `{% assign app_url = page.url | remove_first: '/${base}' %}`;
 
@@ -96,7 +145,7 @@ const rewriteFrontMatter = (text) => {
 const hasFrontMatter = (buf) => buf.slice(0, 4).toString() === '---\n' || buf.slice(0, 5).toString() === '---\r\n';
 
 fs.rmSync(OUT, { recursive: true, force: true });
-let copied = 0, processed = 0;
+let copied = 0, processed = 0, redirected = 0;
 const walk = (dir) => {
   for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
     const abs = path.join(dir, ent.name);
@@ -107,7 +156,11 @@ const walk = (dir) => {
     const dest = path.join(OUT, rel);
     fs.mkdirSync(path.dirname(dest), { recursive: true });
     const buf = fs.readFileSync(abs);
-    if (hasFrontMatter(buf)) {
+    const moved = /\.(md|markdown|html)$/.test(rel) && hasFrontMatter(buf) ? movedTo(buf.toString('utf8')) : null;
+    if (moved) {
+      fs.writeFileSync(dest.replace(/\.(md|markdown)$/, '.html'), redirectStub(`/${base}${moved.link}`, moved.to));
+      redirected++;
+    } else if (hasFrontMatter(buf)) {
       fs.writeFileSync(dest, rewriteLiquid(rewriteFrontMatter(buf.toString('utf8'))));
       processed++;
     } else if (/\.(md|markdown)$/.test(rel)) {
@@ -159,4 +212,4 @@ sitemap: false
 `,
 );
 
-console.log(`${app} -> ${base}/: ${processed} pages rewritten, ${copied} files copied, ${excludes.size} excluded (${[...excludes].join(', ') || 'none'}); layout _layouts/${layoutFile}.html`);
+console.log(`${app} -> ${base}/: ${processed} pages rewritten, ${redirected} moved pages redirected, ${copied} files copied, ${excludes.size} excluded (${[...excludes].join(', ') || 'none'}); layout _layouts/${layoutFile}.html`);

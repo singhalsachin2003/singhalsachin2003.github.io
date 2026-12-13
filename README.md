@@ -12,6 +12,11 @@
 > git add -A && git commit -m "Publish the app sites" && git push
 > ```
 >
+> **Moved study pages.** The CFA and FRM maps, and OTC Learn's products,
+> categories and glossary, now live on groundlearn.com. The sync script writes a
+> redirect stub at each old URL instead of the page (the `MOVED` list near its
+> top), so old links and search results land on the new address.
+>
 > **Never edit `CornerStone/` or `OTC_Learn/` here by hand** — the next sync
 > replaces both folders wholesale. The script's header lists what it rewrites
 > and why. Working notes listed under `exclude:` in an app's `docs/_config.yml`
