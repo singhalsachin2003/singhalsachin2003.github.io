@@ -5,7 +5,7 @@ permalink: /OTC_Learn/privacy/
 
 # Privacy Policy for OTC Learn
 
-**Last updated: 10 December 2026**
+**Last updated: 14 December 2026**
 
 OTC Learn is an educational app about over-the-counter derivatives. This policy
 describes what the app does and does not do with your information.
@@ -115,14 +115,42 @@ Apart from this update check, an app you never sign into makes one other kind
 of request: it asks RevenueCat whether this device has paid access, so that a
 purchase is honoured on a device you have not signed into. That request carries
 the anonymous identifier described under Purchases, and nothing about you or
-how you use the app. Signing in adds requests to the sync service described
-above, and only while you are signed in.
+how you use the app. On Android it also sends the usage statistics described
+below, unless you switch them off. Signing in adds requests to the sync service
+described above, and only while you are signed in.
+
+## Usage statistics
+
+On Android, the app sends anonymous usage statistics to Google Analytics for
+Firebase, so we can see which parts of the app are used and where people stop,
+and decide what to improve. They record which screens you open; which products,
+lessons, quizzes and reviews you start and finish; your quiz scores and whether
+each answer was right; and, if you chose one, the reason you gave on the welcome
+screen. Google's library adds the app version, your device model and
+operating-system version, when the app was in use, in-app purchases (the product
+and its price), and a coarse location, such as your country, worked out from
+your IP address. Each installation is given a random identifier, which changes
+if you reinstall the app.
+
+**Usage statistics never include your name, your email address, your notes or
+anything you type, and they are not linked to your account.** The app does not
+give them a user ID, does not collect your advertising ID or device ID for them,
+and does not use them for advertising.
+
+Google processes this data on our behalf. Its privacy policy is at
+<https://policies.google.com/privacy>, and how Firebase handles data is
+described at <https://firebase.google.com/support/privacy>.
+
+**You can switch usage statistics off** at any time in the app, under Profile →
+Study → Share usage statistics. Once off, the app stops sending them, and the
+choice is kept even if you reset your progress. The iPhone app does not send
+usage statistics.
 
 ## Children
 
 OTC Learn is intended for an adult, professional audience learning about
-financial products. It is not directed at children, it collects no information
-from anyone, including children, and its adverts are limited to a general
+financial products. It is not directed at children, it does not knowingly
+collect information from children, and its adverts are limited to a general
 audience.
 
 ## Advertising
@@ -147,8 +175,8 @@ advert is requested. Google's own description of what it collects is at
 
 **Nothing about your studying is sent to the advertising service** — not your
 progress, your answers, your notes or your email address. The app never asks the
-advertising service to profile you, and no other third-party analytics or
-tracking is used. Neither the sync service nor the purchase service is used to
+advertising service to profile you. Apart from the usage statistics described
+above, which you can switch off, no third-party analytics or tracking is used. Neither the sync service nor the purchase service is used to
 profile you or to advertise to you, and neither receives anything about how you
 use the app beyond what is described above. The update check described above is
 not analytics: it asks one question — is there a newer version of the code — and
