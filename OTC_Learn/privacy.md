@@ -115,9 +115,25 @@ Apart from this update check, an app you never sign into makes one other kind
 of request: it asks RevenueCat whether this device has paid access, so that a
 purchase is honoured on a device you have not signed into. That request carries
 the anonymous identifier described under Purchases, and nothing about you or
-how you use the app. On Android it also sends the usage statistics described
-below, unless you switch them off. Signing in adds requests to the sync service
-described above, and only while you are signed in.
+how you use the app. Until you buy the unlock, it also checks whether it is
+online, as described below, and on Android it sends the usage statistics
+described below, unless you switch them off. Signing in adds requests to the
+sync service described above, and only while you are signed in.
+
+## Checking the connection
+
+The free version is paid for by advertising, and adverts need the internet, so
+without a connection it allows 10 minutes of study a day. To know whether it is
+online, the app asks for a tiny file from groundlearn.com while it is open:
+about once a minute when online, and more often while it is offline. If
+groundlearn.com does not answer, it asks Google's connection check
+(`www.gstatic.com`), the address Android itself uses for the same question.
+
+That request carries nothing about you or how you use the app. It is the same
+as opening a page of our website, and it is not used for advertising, profiling
+or analytics. How much offline time you have used today is kept on your device
+only. Once you have bought the unlock, or if you were using the app before it
+existed, the app makes no connection checks and works offline without a limit.
 
 ## Usage statistics
 

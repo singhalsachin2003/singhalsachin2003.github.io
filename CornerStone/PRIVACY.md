@@ -10,11 +10,11 @@ Cornerstone is a study app for CFA® and FRM® candidates, published by GroundLe
 It works fully without an account, and nothing it stores about your studying leaves your
 device unless you ask it to.**
 
-The app uses the network for four things: advertising until you unlock, an optional
-purchase, over-the-air updates, and an **optional account** that backs your progress
-up. All four are described in full below. If you create no account and never buy the
-unlock, the only outbound requests the app makes are the adverts and a check for a
-content update.
+The app uses the network for five things: advertising until you unlock, a connection
+check that goes with it, an optional purchase, over-the-air updates, and an **optional
+account** that backs your progress up. All five are described in full below. If you create
+no account and never buy the unlock, the only outbound requests the app makes are the
+adverts, the connection check and a check for a content update.
 
 ## What the app stores on your device
 
@@ -103,6 +103,18 @@ nothing about you is stored by that service.
 This is what lets a content correction or a retired promotional code reach you in minutes
 rather than waiting for a store release.
 
+## Connection check and offline study
+
+The free version is paid for by adverts, and adverts need the internet. So until you buy the
+unlock, the app checks now and then whether you are online by requesting a small public file
+from groundlearn.com, the same as opening the website. **Nothing about you or your studying is
+sent**, and nothing is stored about the request beyond the web server's ordinary logs.
+
+Without a connection, the free version gives you 10 minutes of study a day, counted only
+while the app is on screen. After that it asks you to reconnect, and carries on by itself once
+you are back online. Your progress is kept either way. **With the one-time unlock there is no
+connection check and no limit: the app works offline any time.**
+
 ## Advertising
 
 Until you buy the one-time unlock, Cornerstone shows advertising: a small banner on the
@@ -128,8 +140,9 @@ answers, mock results or email address. The app never asks it to profile you.
 
 ## Permissions
 
-- **Internet** — used for the three purposes above, and for nothing else. Study content is
-  bundled with the app and works fully offline.
+- **Internet** — used for the purposes above, and for nothing else. Study content is
+  bundled with the app; with the one-time unlock it works fully offline, and without it
+  offline study is limited to 10 minutes a day (see above).
 - **Notifications** — requested only if you switch on the daily study reminder in Profile. It
   schedules a notification locally on your device; nothing is sent to a server. Declining it,
   or revoking it later in system settings, leaves the rest of the app fully functional.
