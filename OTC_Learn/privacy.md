@@ -5,7 +5,7 @@ permalink: /OTC_Learn/privacy/
 
 # Privacy Policy for OTC Learn
 
-**Last updated: 14 December 2026**
+**Last updated: 25 December 2026**
 
 OTC Learn is an educational app about over-the-counter derivatives. This policy
 describes what the app does and does not do with your information.
@@ -168,8 +168,10 @@ device, the app and its version, and an advertising or device identifier — in
 order to deliver and measure adverts, limit how often you see one, and prevent
 fraud. The app requests **non-personalised adverts only**, on both Android and iPhone, so your adverts are not tailored to your interests. On iPhone it does not ask permission to track you. On Android you can reset or delete your advertising ID in your phone's settings.
 Where the law requires it — in the European Economic Area, the United Kingdom and
-some other regions — Google's consent form is shown first, and if you decline, no
-advert is requested. Google's own description of what it collects is at
+some other regions — Google's consent form is shown before any advert. You can
+decline and still use the whole app: Google may then show limited adverts, which are
+chosen without using your personal data to target them. You can change your answer at any
+time in **Profile → Privacy choices**, which appears wherever the form applies. Google's own description of what it collects is at
 <https://policies.google.com/technologies/ads>, and its privacy policy is at
 <https://policies.google.com/privacy>.
 
