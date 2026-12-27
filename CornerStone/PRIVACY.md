@@ -110,8 +110,8 @@ We use this to contact you by email, or on WhatsApp if you gave a number, with s
 and a reminder to retake the check, and to improve the check. We do this only with your
 consent, and the form is for people aged 18 or over. The details are stored in our database on
 Supabase, on servers in South Korea; Supabase processes them for us. We do not sell them or
-share them for anyone else's marketing. We keep them until you ask us to delete them or we no
-longer need them.
+share them for anyone else's marketing. We keep them for 12 months after you send the form and
+then delete them, or sooner if you ask.
 
 **This is separate from an account.** Deleting your account does not delete a form you sent. To
 withdraw your consent or have those details deleted, email
