@@ -1,6 +1,6 @@
 # Privacy Policy — Cornerstone
 
-**Last updated: 25 December 2026**
+**Last updated: 27 December 2026**
 
 Cornerstone is a study app for CFA® and FRM® candidates, published by GroundLearn.
 
@@ -10,10 +10,11 @@ Cornerstone is a study app for CFA® and FRM® candidates, published by GroundLe
 It works fully without an account, and nothing it stores about your studying leaves your
 device unless you ask it to.**
 
-The app uses the network for five things: advertising until you unlock, a connection
-check that goes with it, an optional purchase, over-the-air updates, and an **optional
-account** that backs your progress up. All five are described in full below. If you create
-no account and never buy the unlock, the only outbound requests the app makes are the
+The app uses the network for six things: advertising until you unlock, a connection
+check that goes with it, an optional purchase, over-the-air updates, an **optional
+account** that backs your progress up, and an **optional form** at the end of the readiness
+check. All six are described in full below. If you create no account, never send that form
+and never buy the unlock, the only outbound requests the app makes are the
 adverts, the connection check and a check for a content update.
 
 ## What the app stores on your device
@@ -93,6 +94,30 @@ means nobody can grant themselves paid access by editing their own record.
 Backup is a best-effort copy rather than a live mirror: the app uploads when it can reach
 the server and carries on normally when it cannot.
 
+## Readiness check
+
+The readiness check asks about your situation and some sample questions, and works out a
+result **on your device**. You see all of it without giving us anything, and your answers are
+discarded when you leave the screen.
+
+Under the result there is an **optional form**. If you choose to send it, we save:
+
+- your email address, and your first name and WhatsApp number if you give them
+- your answers and your result
+- the consent wording you agreed to, the time, and whether you used the Android or iPhone app
+
+We use this to contact you by email, or on WhatsApp if you gave a number, with study guidance
+and a reminder to retake the check, and to improve the check. We do this only with your
+consent, and the form is for people aged 18 or over. The details are stored in our database on
+Supabase, on servers in South Korea; Supabase processes them for us. We do not sell them or
+share them for anyone else's marketing. We keep them until you ask us to delete them or we no
+longer need them.
+
+**This is separate from an account.** Deleting your account does not delete a form you sent. To
+withdraw your consent or have those details deleted, email
+[support@groundlearn.com](mailto:support@groundlearn.com). The same check on our website saves
+to the same place, under the [website privacy policy](https://groundlearn.com/privacy/).
+
 ## Over-the-air updates
 
 The app checks Expo's update service (Expo, operated by 650 Industries, Inc.) for a newer
@@ -155,8 +180,9 @@ answers, mock results or email address. The app never asks it to profile you.
 Cornerstone contains one advertising SDK (Google AdMob, shown until you unlock), no analytics SDKs,
 no crash-reporting SDKs and no social login. The only third parties that receive anything are
 Google AdMob (for adverts), Google Play or Apple (for payment), RevenueCat (for entitlement
-checking), Expo's update service (for updates) and — only if you create an account — Supabase
-(for the progress backup), each strictly as described above.
+checking), Expo's update service (for updates) and — only if you create an account or send the
+readiness check form — Supabase (for the progress backup and the form), each strictly as
+described above.
 
 ## Children
 
