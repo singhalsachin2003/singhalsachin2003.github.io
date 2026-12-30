@@ -1,6 +1,6 @@
 # Privacy Policy — Cornerstone
 
-**Last updated: 27 December 2026**
+**Last updated: 30 December 2026**
 
 Cornerstone is a study app for CFA® and FRM® candidates, published by GroundLearn.
 
@@ -147,7 +147,7 @@ Home, Topics, Review and Profile screens, the glossary, the formula sheet, the s
 and the results of a sitting, and an occasional full-screen advert after you finish a set
 of snapshot cards or a practice or mock sitting. It never appears in the middle of a
 question or a sitting. The adverts are served by Google AdMob. **Buying the unlock removes them**, and
-anyone who was using Cornerstone before advertising was introduced does not see any.
+anyone who was using Cornerstone before advertising was introduced does not see any. It shows none if the app store tells us you are under 13.
 
 To show an advert, Google's advertising library collects and uses information from your
 device — your IP address, the type and operating-system version of your device, the app
@@ -183,6 +183,20 @@ Google AdMob (for adverts), Google Play or Apple (for payment), RevenueCat (for 
 checking), Expo's update service (for updates) and — only if you create an account or send the
 readiness check form — Supabase (for the progress backup and the form), each strictly as
 described above.
+
+## Age range
+
+Some places, including some US states, have laws that make app stores share a user's age
+range with apps. Where such a law applies to you, the app asks Apple or Google for your age
+range when it opens. Apple or Google may show you a message about this first. We receive
+only a range, such as "under 13", never your date of birth or an ID.
+
+If the range is under 13, the app shows no adverts, does not offer a new account, and does
+not show the readiness check form. Signing in to an account you already have still works.
+The range is used for nothing else. It is held only while the app is open. It is not saved,
+not added to your account or backup, not sent to us or anyone else, and never used for
+advertising. If no range is shared, the app works as usual. This applies from version 1.3.5
+of the app.
 
 ## Children
 

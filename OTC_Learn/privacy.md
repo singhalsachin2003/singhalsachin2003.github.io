@@ -5,7 +5,7 @@ permalink: /OTC_Learn/privacy/
 
 # Privacy Policy for OTC Learn
 
-**Last updated: 25 December 2026**
+**Last updated: 30 December 2026**
 
 OTC Learn is an educational app about over-the-counter derivatives. This policy
 describes what the app does and does not do with your information.
@@ -142,7 +142,7 @@ Firebase, so we can see which parts of the app are used and where people stop,
 and decide what to improve. They record which screens you open; which products,
 lessons, quizzes and reviews you start and finish; your quiz scores and whether
 each answer was right; and, if you chose one, the reason you gave on the welcome
-screen. Google's library adds the app version, your device model and
+screen. It sends none if the app store tells us you are under 13. Google's library adds the app version, your device model and
 operating-system version, when the app was in use, in-app purchases (the product
 and its price), and a coarse location, such as your country, worked out from
 your IP address. Each installation is given a random identifier, which changes
@@ -162,6 +162,22 @@ Study → Share usage statistics. Once off, the app stops sending them, and the
 choice is kept even if you reset your progress. The iPhone app does not send
 usage statistics.
 
+## Age range
+
+Some places, including some US states, have laws that make app stores share a
+user's age range with apps. Where such a law applies to you, the app asks
+Apple or Google for your age range when it opens. Apple or Google may show you
+a message about this first. We receive only a range, such as "under 13", never
+your date of birth or an ID.
+
+If the range is under 13, the app shows no adverts, sends no usage statistics,
+and does not offer a new account. Signing in to an account you already have
+still works. The range is used for nothing else. It is held only while the app
+is open. It is not saved, not added to your account, not sent to us or anyone
+else, and never used for advertising or recorded in usage statistics. If no
+range is shared, the app works as usual. This applies from version 1.4.3 of
+the app.
+
 ## Children
 
 OTC Learn is intended for an adult, professional audience learning about
@@ -176,7 +192,7 @@ the browsing screens and the quiz results, and an occasional full-screen advert
 after you finish a quiz or a lesson. It never appears in the middle of a lesson
 or a question. The adverts are
 served by Google AdMob. **Buying the unlock removes them**, and anyone who was
-using the app before advertising was introduced does not see any.
+using the app before advertising was introduced does not see any. It shows none if the app store tells us you are under 13.
 
 To show an advert, Google's advertising library collects and uses information
 from your device — your IP address, the type and operating-system version of your
